@@ -1,0 +1,15 @@
+Cosmic Pulse Clock
+==================
+
+Project Description
+-------------------
+Built a “Cosmic Pulse Clock” entirely with HTML, CSS, and plain JavaScript. The interface blends a cosmic gradient background, glassmorphism effects, and orbiting accents to reimagine the classic analog clock. Smooth hand motion with a synchronized digital readout keeps time accurate, while ambient particles drift across the canvas to maintain the immersive atmosphere. It’s an expressive example of how far core web technologies can go without relying on external frameworks.
+
+Technical Highlights
+--------------------
+• Single-page implementation in `Javascript_Clock/index.html`, no libraries or frameworks required.
+• CSS handles the cosmic aesthetic: layered radial gradients, blur filters, glassmorphism panels, keyframe animations, and `:nth-child` selectors to emphasize major tick marks.
+• Clock markers and numerals are prebuilt in HTML; ambient particles are added once with the DOM API to keep runtime work minimal.
+• Plain JavaScript manages timekeeping: a `setInterval` loop updates analog hand rotation and digital readouts using the Date API plus `toLocaleTimeString`/`toLocaleDateString`.
+• Responsive layout via CSS clamps and media queries ensures the clock remains centered and smooth on different screen sizes while the animation stays fluid.
+
